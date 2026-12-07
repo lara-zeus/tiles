@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-tiles.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-tiles.webp?v=1" /></a>
 </p>
 
 <h4 align="center">Lara Zeus Tiles is a collection of components to present your data in an elegant way.</h4>
