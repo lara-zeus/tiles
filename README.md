@@ -1,57 +1,205 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-tiles.webp?v=1" /></a>
+  <a href="https://larazeus.com/tiles">
+    <img src="https://larazeus.com/images/lara-zeus-tiles.webp?v=1" alt="Lara Zeus Tiles" />
+  </a>
 </p>
 
-<h4 align="center">Lara Zeus Tiles is a collection of components to present your data in an elegant way.</h4>
+<h3 align="center">A collection of Filament components to present your data in an elegant way.</h3>
 
-## Versions
+<p align="center">
+  <a href="https://demo.larazeus.com">Live Demo</a>
+  ·
+  <a href="https://larazeus.com/tiles">Documentation</a>
+  ·
+  <a href="https://discord.com/channels/883083792112300104/1282763077611421829">Discord</a>
+  ·
+  <a href="https://github.com/lara-zeus/tiles/issues">Report Issue</a>
+</p>
 
-| Plugin Version | Filament Version |
-| --- | --- |
-| `v1.x` | `v2.x` |
-| `v2.x` | `v3.x` |
-| `v3.x` | `v3.x` |
+<p align="center">
+
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/lara-zeus/core.svg?color=yellow&style=flat-square&label=Zeus-Core&logo=data:image/png;base64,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)](https://packagist.org/packages/lara-zeus/core)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/lara-zeus/tiles.svg?style=flat-square)](https://packagist.org/packages/lara-zeus/tiles)
+[![Code Style](https://img.shields.io/github/actions/workflow/status/lara-zeus/tiles/fix-php-code-style-issues.yml?label=code-style&style=flat-square&branch=3.x)](https://github.com/lara-zeus/tiles/actions?query=workflow%3Afix-php-code-style-issues+branch%3A3.x)
+[![Total Downloads](https://img.shields.io/packagist/dt/lara-zeus/tiles.svg?style=flat-square)](https://packagist.org/packages/lara-zeus/tiles)
+[![Total Stars](https://img.shields.io/github/stars/lara-zeus/tiles?style=flat-square)](https://github.com/lara-zeus/tiles)
+[![Plumb score](https://plumbphp.dev/badges/lara-zeus/tiles/composite.svg)](https://plumbphp.dev/lara-zeus/tiles)
+
+</p>
+
+<p align="center">
+  <em>If you find Tiles useful, please consider giving it a star ⭐</em>
+</p>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Support Filament](#support-filament)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Compatibility & Requirements](#compatibility--requirements)
+- [Quick Start](#quick-start)
+- [Testing & Quality Checks](#testing--quality-checks)
+- [Support & Community](#support--community)
+- [Contributing & Security](#contributing--security)
+- [Credits & License](#credits--license)
+
+---
+
+## Overview
+
+**Lara Zeus Tiles** is built on the [TALL stack](https://tallstack.dev/) and [Filament](https://filamentphp.com). It provides a collection of components to present user and entity data—such as avatar, name, email, tooltips, and popovers—in an elegant layout across tables, forms, selects, and infolists.
+
+---
+
+## Support Filament
+
+<a href="https://github.com/sponsors/danharrin">
+  <img alt="Sponsor Filament" src="https://larazeus.com/images/filament-sponsor-banner.webp" />
+</a>
+
+---
 
 ## Features
 
-- 🔥 Table column
-- 🔥 Form layout component
-- 🔥 Infolist entry
-- 🔥 Select component
+- **Table Column** — Display records with avatar, description, tooltip, and popover in Filament tables (`TileColumn`).
+- **Form Layout Component** — Present rich summary blocks like "Created By" in Filament forms (`TileLayout`).
+- **Infolist Entry** — Render formatted tile entries inside Filament infolists (`TileEntry`).
+- **Select Component** — Searchable select field displaying images and descriptions (`TileSelect`).
 
-and more in the way.
+---
 
-## Demo
+## Screenshots
 
-visit our demo site: https://demo.larazeus.com/admin/tiles
+Table Column with tooltip:
 
+![](https://larazeus.com/images/screenshots/tiles/admin-1.webp)
 
-## Full Documentation
+Form Layout:
 
-visit our website to get the full documentation: https://larazeus.com/tiles
+![](https://larazeus.com/images/screenshots/tiles/admin-2.webp)
 
-## Changelog
+Infolist Entry:
 
-Please see [CHANGELOG](CHANGELOG.md) for more information what has changed recently.
+![](https://larazeus.com/images/screenshots/tiles/admin-3.webp)
 
-## Support
-available support channels:
-* using our channel `#tiles` on [Discord](https://discord.com/channels/883083792112300104/1282763077611421829)
-* email us using the [contact center](https://larazeus.com/contact-us)
+Table Column with popover to show more details:
 
-## Contributing
+![](https://larazeus.com/images/screenshots/tiles/admin-4.webp)
 
-Please see [CONTRIBUTING](CONTRIBUTING.md) for details.
+Select Form with image and description:
 
-## Security
+![](https://larazeus.com/images/screenshots/tiles/admin-5.webp)
 
-If you discover any security related issues, please email info@larazeus.com instead of using the issue tracker.
+Select Form with search:
 
-## Credits
+![](https://larazeus.com/images/screenshots/tiles/admin-6.webp)
 
--   [Lara Zeus (Ash)](https://github.com/atmonshi)
--   [All Contributors](../../contributors)
+---
 
-## License
+## Compatibility & Requirements
 
-The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
+| Tiles Version | Filament Version |
+| :--- | :--- |
+| `v3.x` | `v3.x` - `v5.x` |
+| `v2.x` | `v3.x` |
+| `v1.x` | `v2.x` |
+
+- **PHP**: `^8.2`
+
+---
+
+## Quick Start
+
+> [!TIP]
+> Want a pre-configured starter project? Check out the [Zeus Starter Kit](https://github.com/lara-zeus/zeus).
+
+### 1. Install via Composer
+
+```bash
+composer require lara-zeus/tiles
+```
+
+### 2. Use the Components
+
+Use any of the Tiles components in your Filament forms, tables, or infolists:
+
+```php
+// Form Layout
+TileLayout::make('name')
+    ->columnSpanFull()
+    ->label('Created By')
+    ->icon('tabler-dots-vertical')
+    ->description(fn (User $record) => $record->email)
+    ->popover(fn (User $record) => view('filament.hooks.user-popover', ['record' => $record]))
+    ->tooltip(fn (User $record) => $record->id)
+    ->image(fn (User $record) => $record->profile_photo_url);
+
+// Form Select
+TileSelect::make('billable_id')
+    ->model(User::class)
+    ->titleKey('name')
+    ->imageKey('profile_photo_url')
+    ->descriptionKey('email')
+    ->label('User');
+
+// Table Column
+TileColumn::make('name')
+    ->icon('tabler-dots-vertical')
+    ->description(fn (User $record) => $record->email)
+    ->image(fn (User $record) => $record->profile_photo_url);
+
+// Infolist Entry
+TileEntry::make('name')
+    ->icon('tabler-dots-vertical')
+    ->description(fn (User $record) => $record->email)
+    ->image(fn (User $record) => $record->profile_photo_url);
+```
+
+For asset publishing and customization options, see the **[Full Documentation](https://larazeus.com/tiles)**.
+
+---
+
+## Testing & Quality Checks
+
+To run static analysis and code-style checks locally:
+
+```bash
+# Run PHPStan / Larastan static analysis
+composer test
+
+# Or run PHPStan directly
+composer test:phpstan
+
+# Check & format code style with Laravel Pint
+composer pint
+```
+
+---
+
+## Support & Community
+
+- **Documentation**: [larazeus.com/tiles](https://larazeus.com/tiles)
+- **Live Demo**: [demo.larazeus.com](https://demo.larazeus.com)
+- **Discord**: [Join our `#tiles` Discord channel](https://discord.com/channels/883083792112300104/1282763077611421829)
+- **GitHub Issues**: [Open an issue](https://github.com/lara-zeus/tiles/issues)
+- **Contact**: [larazeus.com/contact-us](https://larazeus.com/contact-us)
+
+---
+
+## Contributing & Security
+
+- **Changelog**: See [CHANGELOG.md](CHANGELOG.md) for recent releases and changes.
+- **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on submitting pull requests.
+- **Security**: If you discover a security vulnerability, please email `info@larazeus.com` instead of using the public issue tracker.
+
+---
+
+## Credits & License
+
+- [Lara Zeus (Ash)](https://github.com/atmonshi)
+- [All Contributors](../../contributors)
+
+Licensed under the **MIT License**. See [LICENSE.md](LICENSE.md) for details.
